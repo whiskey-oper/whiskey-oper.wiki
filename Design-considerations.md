@@ -37,6 +37,6 @@ Auto-save = Silently saves your work when leaving so you won't lose whatever you
 >I will address this by...
 
 ### Usability
->Usability is about a link or "title" that functions for how a website should 
+>Usability is about a link or "title" that functions for how a website should work effectively and efficiently with no error mistakes.
 
 >I will address this by...
