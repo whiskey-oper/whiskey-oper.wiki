@@ -1,6 +1,6 @@
 ## Overview
  ***What exactly am I creating?***
->For those users who are unsure, I am creating a personal website of a portfolio that showcases my ideas and creativity of both HTML and CSS.
+>For those users who are curious, I am creating a personal website of a portfolio that showcases my ideas and creativity of both HTML and CSS.
 
 
 ## End Users
@@ -29,11 +29,14 @@
 >I will address this by...
 
 ### Functionality
->Functionality is about navigating the user to where they want to go and how to get there by using a "Search Bar" 
+>Functionality is about navigating the user to where they want to go and how to get there by using each of the online tools followed below :
+"Search Bar" = for typing exactly what you need.
+"Filter" toggle = Hide what you *really* don't need (such as sizes, colors)
+Auto-save = Silently saves your work when leaving so you won't lose whatever you have online
 
 >I will address this by...
 
 ### Usability
->Usability is about 
+>Usability is about a link or "title" that functions for how a website should 
 
 >I will address this by...
