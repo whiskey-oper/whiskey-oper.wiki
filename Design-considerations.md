@@ -4,7 +4,7 @@
 
 
 ## End Users
-> 
+> This is for targeting an audience that are local clients or pupils from university who value for a efficient, functional, and useable website. A website that has proper navigation with a speed response for a user because this type of coding doesn't make them wait.
 
 ## Requirements
 
@@ -26,17 +26,17 @@
 ### Aesthetics
 >Aesthetics is about designing the website by changing the appearance of how it looks that includes changing the font styles, background color, text alignment - how to position the headings or paragraphs - and adding images.
 
->I will address this by...
+>I will address this by making the site more appealing but also more simple to the users liking to the website.
 
 ### Functionality
 >Functionality is about navigating the user to where they want to go and how to get there by using each of the online tools followed below :
-"Search Bar" = for typing exactly what you need.
-"Filter" toggle = Hide what you *really* don't need (such as sizes, colors)
-Auto-save = Silently saves your work when leaving so you won't lose whatever you have online
+"Search Bar" = For typing exactly what the user requires.
+"Filter" toggle = Hide what the user doesn't *exactly* need (such as sizes, colors)
+Auto-save = Silently saves the user's work when leaving so any work won't be lost online.
 
->I will address this by...
+>I will address this by adding an "Search Bar" for users to collectively search for what they desires while also working on 
 
 ### Usability
->Usability is about a link or "title" that functions for how a website should work effectively and efficiently with no error mistakes.
+>Usability is about a link or "title" that functions for how a website should work effectively and efficiently with no error mistakes but most of all, that it is *easier* to use depending on what the user is looking for in the website.
 
 >I will address this by...
