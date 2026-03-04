@@ -34,7 +34,7 @@
 "Filter" toggle = Hide what the user doesn't *exactly* need (such as sizes, colors)
 Auto-save = Silently saves the user's work when leaving so any work won't be lost online.
 
->I will address this by adding an "Search Bar" for users to collectively search for what they desires while also working on 
+>I will address this by adding an "Search Bar" for users to collectively search for what they want the most.
 
 ### Usability
 >Usability is about a link or "title" that functions for how a website should work effectively and efficiently with no error mistakes but most of all, that it is *easier* to use depending on what the user is looking for in the website.
