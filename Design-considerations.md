@@ -30,9 +30,9 @@
 
 ### Functionality
 >Functionality is about navigating the user to where they want to go and how to get there by using each of the online tools followed below :
-- >"Search Bar" = For typing exactly what the user requires.
-- >"Filter" toggle = Hide what the user doesn't *exactly* need (such as sizes, colors)
-- >Auto-save = Silently saves the user's work when leaving so any work won't be lost online.
+>- "Search Bar" = For typing exactly what the user requires.
+>- "Filter" toggle = Hide what the user doesn't *exactly* need (such as sizes, colors)
+>- Auto-save = Silently saves the user's work when leaving so any work won't be lost online.
 
 >I will address this by adding an "Search Bar" for users to collectively search for what they want the most.
 
