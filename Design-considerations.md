@@ -11,7 +11,7 @@
 - Navigation Bar
     - Link to Homepage
     - Home button must be visible and should be able to function well without the user 
-    - Spec3
+    - 
 - Req2
     - Spec1
     - Spec2
