@@ -15,7 +15,7 @@
 - Easy for bad eyesight users
     - All font sizes for body texts must at least be 16px
     - A much needed contrast of color and bolder texts for users to read
-- 
+- Req3
     - Spec1
     - Spec2
     - Spec3
