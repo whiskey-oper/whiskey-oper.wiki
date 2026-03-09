@@ -10,13 +10,12 @@
 
 - Navigation Bar
     - Link to Homepage
-    - Home button must be visible and should be able to function well without the user 
-    - 
-- Req2
-    - Spec1
-    - Spec2
-    - Spec3
-- Req3
+    - Any link to other pages must be visible and function well
+    - The link should respond without the user waiting for a span of 3mins or more
+- Easy for bad eyesight users
+    - All font sizes for body texts must at least be 16px
+    - A much needed contrast of color and bolder texts for users to read
+- 
     - Spec1
     - Spec2
     - Spec3
@@ -39,4 +38,4 @@
 ### Usability
 >Usability is about a link or "title" that functions for how a website should work effectively and efficiently with no error mistakes but most of all, that it is *easier* to use depending on what the user is looking for in the website.
 
->I will address this by...
+>I will address this by always checking how each button is functioning easily and check for any errors within the coding.
